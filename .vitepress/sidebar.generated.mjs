@@ -116,12 +116,16 @@ export default {
       "collapsed": false,
       "items": [
         {
-          "text": "基本知识",
+          "text": "绪论",
           "collapsed": false,
           "items": [
             {
-              "text": "数据结构",
-              "link": "/data-structure/basics/basics"
+              "text": "数据结构的基本概念和术语",
+              "link": "/data-structure/introduction/concepts"
+            },
+            {
+              "text": "算法和算法分析",
+              "link": "/data-structure/introduction/algorithm"
             }
           ]
         },

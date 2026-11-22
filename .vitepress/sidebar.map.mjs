@@ -149,7 +149,10 @@ export default {
       label: '从 TB335FC 看联想-联发科',
       order: ['tb335fc_shortened_analysis', 'tb335fc_analysis']
     },
-    'data-structure/basics': '基本知识',
+    'data-structure/introduction': {
+      label: '绪论',
+      order: ['concepts', 'algorithm'],
+    },
     'data-structure/linear_list': {
       label: '线性表',
       // 按教材顺序：定义/数组与链表 → 顺序表与链表的比较 → 应用
