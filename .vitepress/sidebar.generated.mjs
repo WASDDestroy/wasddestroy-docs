@@ -202,6 +202,20 @@ export default {
             {
               "text": "哈夫曼编码",
               "link": "/data-structure/tree/huffman_encoding"
+            },
+            {
+              "text": "案例分析和实现",
+              "link": "/data-structure/tree/instances"
+            }
+          ]
+        },
+        {
+          "text": "图",
+          "collapsed": false,
+          "items": [
+            {
+              "text": "图",
+              "link": "/data-structure/graph/definition_and_features"
             }
           ]
         }

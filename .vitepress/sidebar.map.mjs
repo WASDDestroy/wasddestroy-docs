@@ -64,6 +64,14 @@ export default {
     'data-structure': {
       label: '数据结构（C 语言第三版）',
       collapsed: false,
+      order: [
+        'introduction',
+        'linear_list',
+        'stack_and_queue',
+        'string_array_and_list',
+        'tree',
+        'graph', 
+      ],
     },
 
     // 子站的分组与目录层级不一致（generic/ 拆成三个分组，且交错放置），
@@ -169,8 +177,15 @@ export default {
         'threaded_binary_tree',
         'tree_and_forest',
         'huffman_encoding',
+        'instances',
       ],
     },
+    'data-structure/graph': {
+      label: '图',
+      order: [
+        'definition_and_features',
+      ],
+    }
   },
 
   // 只列「H1 太长或与侧栏习惯叫法不同」的条目；其余直接用 H1。
