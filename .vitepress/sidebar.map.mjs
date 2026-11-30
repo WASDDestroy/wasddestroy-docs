@@ -184,6 +184,8 @@ export default {
       label: '图',
       order: [
         'definition_and_features',
+        'storage_structure',
+        'traverse_a_graph',
       ],
     }
   },

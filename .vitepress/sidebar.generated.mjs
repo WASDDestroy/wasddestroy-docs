@@ -156,6 +156,14 @@ export default {
               "link": "/data-structure/stack_and_queue/definition_and_features"
             },
             {
+              "text": "实现队列",
+              "link": "/data-structure/stack_and_queue/implement_a_queue"
+            },
+            {
+              "text": "实现栈",
+              "link": "/data-structure/stack_and_queue/implement_a_stack"
+            },
+            {
               "text": "案例分析和实现",
               "link": "/data-structure/stack_and_queue/instances"
             }
@@ -216,6 +224,14 @@ export default {
             {
               "text": "图",
               "link": "/data-structure/graph/definition_and_features"
+            },
+            {
+              "text": "图的存储结构",
+              "link": "/data-structure/graph/storage_structure"
+            },
+            {
+              "text": "图的遍历",
+              "link": "/data-structure/graph/traverse_a_graph"
             }
           ]
         }
