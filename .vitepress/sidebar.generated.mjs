@@ -78,7 +78,7 @@ export default {
   ],
   "/lenovo/": [
     {
-      "text": "联想通用教程",
+      "text": "联想通用",
       "collapsed": false,
       "items": [
         {
@@ -94,7 +94,7 @@ export default {
           "link": "/lenovo/unlock_application_page"
         },
         {
-          "text": "通用刷机教程",
+          "text": "通用",
           "collapsed": false,
           "items": [
             {
@@ -104,7 +104,7 @@ export default {
           ]
         },
         {
-          "text": "高通平台通用教程",
+          "text": "高通",
           "collapsed": false,
           "items": [
             {
