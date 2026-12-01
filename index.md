@@ -5,14 +5,14 @@ layout: home
 hero:
   name: 刷机只能中午刷
   text: 因为早晚要出事
-  tagline: LD_PRELOAD=./preload.so /system/bin/toybox id
+  tagline: ORANGE STATE
   image:
     src: /hero.svg
     alt: The system has been destroyed
   actions:
     - theme: brand
-      text: 全部文档导航
-      link: /
+      text: 站点使用说明
+      link: /generic_knowledge/before_we_start
 
 features:
   - title: TB710FU Doc
@@ -20,7 +20,7 @@ features:
     link: /tb710fu-doc/index
     linkText: 跳转
   - title: 通识
-    details: 都刷机了这些得懂吧？
+    details: 刷机之前建议阅读这些文章
     link: /generic_knowledge
     linkText: 跳转
   - title: 联想专区
