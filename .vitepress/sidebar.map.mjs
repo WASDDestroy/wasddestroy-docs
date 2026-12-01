@@ -55,6 +55,7 @@ export default {
         'lenovo_quick_fix_tips',
         'research_on_sn_img',
         'unlock_application_page',
+        'qualcomm',
         'mtk_tb335fc',
         'mtk_notes'],
     },
@@ -87,11 +88,6 @@ export default {
             'generic/before_we_start',
             'generic/specs',
             'generic/versions',
-            'generic/flash_unlocked_device',
-            'generic/lock_bootloader',
-            'generic/before_flashing',
-            'generic/root_your_device_lkm',
-            'generic/unbrick_device',
             'generic/update_while_keeping_root',
           ],
         },
@@ -151,6 +147,16 @@ export default {
   },
 
   dirs: {
+    'lenovo/qualcomm': {
+      label: '高通平台通用教程',
+      order: [
+        'flash_unlocked_device',
+        'lock_bootloader',
+        'before_flashing',
+        'root_your_device_lkm',
+        'unbrick_device',
+      ],
+    },
     'lenovo/mtk_tb335fc': {
       label: '从 TB335FC 看联想-联发科',
       order: ['tb335fc_shortened_analysis', 'tb335fc_analysis']
@@ -204,14 +210,14 @@ export default {
     'lenovo/unlock_application_page': '解锁申请网站前端 JavaScript 分析',
     'lenovo/mtk_tb335fc/tb335fc_shortened_analysis': 'TB335FC 救砖包分析（简）',
     'lenovo/mtk_tb335fc/tb335fc_analysis': 'TB335FC 救砖包分析',
+    'lenovo/qualcomm/flash_unlocked_device': '解锁 Bootloader',
+    'lenovo/qualcomm/lock_bootloader': '锁定 Bootloader',
+    'lenovo/qualcomm/before_flashing': '全量备份 (必做) ⭐',
+    'lenovo/qualcomm/root_your_device_lkm': '刷 Root (Ramdisk)',
 
     'tb710fu-doc/generic/before_we_start': '序言',
     'tb710fu-doc/generic/specs': '设备参数',
     'tb710fu-doc/generic/versions': '版本目录',
-    'tb710fu-doc/generic/flash_unlocked_device': '解锁 Bootloader',
-    'tb710fu-doc/generic/lock_bootloader': '锁定 Bootloader',
-    'tb710fu-doc/generic/before_flashing': '全量备份 (必做) ⭐',
-    'tb710fu-doc/generic/root_your_device_lkm': '刷 Root (Ramdisk)',
     'tb710fu-doc/generic/update_while_keeping_root': '保留用户数据和 Root 权限进行系统增量更新',
     'tb710fu-doc/generic/faq': '常见问题速查',
     'tb710fu-doc/generic/resource_download': '资源下载',

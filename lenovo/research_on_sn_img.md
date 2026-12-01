@@ -222,7 +222,7 @@ src = input("UFS SN: ").strip()
 print(hashlib.sha256(src.encode("ascii")).digest().hex())
 ```
 
-我的运行结果如下，你可以查阅 [TB710FU 官解教程](/tb710fu-doc/generic/flash_unlocked_device.md) 来确定我的 Bootloader SN：
+我的运行结果如下，你可以查阅 [TB710FU 官解教程](/lenovo/qualcomm/flash_unlocked_device) 来确定我的 Bootloader SN：
 
 ```text
 UFS SN: 55fdf741

@@ -69,7 +69,7 @@ Android 开放源代码项目（Android Open-Source Project） 是一个开放�
 
 你会发现，1 + 2 + 8 三点组合起来，可以成为投屏利器，也可以被不法分子利用。非必要情况不要开启 USB 调试。
 
-如果你确实需要开启调试，请参考 [开启 USB 调试教程](../tb710fu-doc/generic/flash_unlocked_device.md#打开-usb-调试) 。
+如果你确实需要开启调试，请参考 [开启 USB 调试教程](/lenovo/qualcomm/flash_unlocked_device#打开-usb-调试) 。
 
 ## Fastboot
 

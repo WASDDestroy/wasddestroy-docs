@@ -90,6 +90,32 @@ export default {
           "link": "/lenovo/unlock_application_page"
         },
         {
+          "text": "高通平台通用教程",
+          "collapsed": false,
+          "items": [
+            {
+              "text": "解锁 Bootloader",
+              "link": "/lenovo/qualcomm/flash_unlocked_device"
+            },
+            {
+              "text": "锁定 Bootloader",
+              "link": "/lenovo/qualcomm/lock_bootloader"
+            },
+            {
+              "text": "全量备份 (必做) ⭐",
+              "link": "/lenovo/qualcomm/before_flashing"
+            },
+            {
+              "text": "刷 Root (Ramdisk)",
+              "link": "/lenovo/qualcomm/root_your_device_lkm"
+            },
+            {
+              "text": "救砖",
+              "link": "/lenovo/qualcomm/unbrick_device"
+            }
+          ]
+        },
+        {
           "text": "从 TB335FC 看联想-联发科",
           "collapsed": false,
           "items": [
@@ -254,26 +280,6 @@ export default {
         {
           "text": "版本目录",
           "link": "/tb710fu-doc/generic/versions"
-        },
-        {
-          "text": "解锁 Bootloader",
-          "link": "/tb710fu-doc/generic/flash_unlocked_device"
-        },
-        {
-          "text": "锁定 Bootloader",
-          "link": "/tb710fu-doc/generic/lock_bootloader"
-        },
-        {
-          "text": "全量备份 (必做) ⭐",
-          "link": "/tb710fu-doc/generic/before_flashing"
-        },
-        {
-          "text": "刷 Root (Ramdisk)",
-          "link": "/tb710fu-doc/generic/root_your_device_lkm"
-        },
-        {
-          "text": "救砖",
-          "link": "/tb710fu-doc/generic/unbrick_device"
         },
         {
           "text": "保留用户数据和 Root 权限进行系统增量更新",
