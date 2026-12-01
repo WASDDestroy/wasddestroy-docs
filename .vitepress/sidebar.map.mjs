@@ -55,6 +55,7 @@ export default {
         'lenovo_quick_fix_tips',
         'research_on_sn_img',
         'unlock_application_page',
+        'generic',
         'qualcomm',
         'mtk_tb335fc',
         'mtk_notes'],
@@ -88,7 +89,6 @@ export default {
             'generic/before_we_start',
             'generic/specs',
             'generic/versions',
-            'generic/update_while_keeping_root',
           ],
         },
         {
@@ -147,6 +147,10 @@ export default {
   },
 
   dirs: {
+    'lenovo/generic': {
+      label: '通用刷机教程',
+      order: ['update_while_keeping_root'],
+    },
     'lenovo/qualcomm': {
       label: '高通平台通用教程',
       order: [
@@ -208,6 +212,7 @@ export default {
     'lenovo/lenovo_quick_fix_tips': '官方刷机工具小妙招',
     'lenovo/research_on_sn_img': '解锁流程逆向',
     'lenovo/unlock_application_page': '解锁申请网站前端 JavaScript 分析',
+    'lenovo/generic/update_while_keeping_root': '保留用户数据和 Root 权限进行系统增量更新',
     'lenovo/mtk_tb335fc/tb335fc_shortened_analysis': 'TB335FC 救砖包分析（简）',
     'lenovo/mtk_tb335fc/tb335fc_analysis': 'TB335FC 救砖包分析',
     'lenovo/qualcomm/flash_unlocked_device': '解锁 Bootloader',
@@ -218,7 +223,6 @@ export default {
     'tb710fu-doc/generic/before_we_start': '序言',
     'tb710fu-doc/generic/specs': '设备参数',
     'tb710fu-doc/generic/versions': '版本目录',
-    'tb710fu-doc/generic/update_while_keeping_root': '保留用户数据和 Root 权限进行系统增量更新',
     'tb710fu-doc/generic/faq': '常见问题速查',
     'tb710fu-doc/generic/resource_download': '资源下载',
     'tb710fu-doc/generic/notes_on_official_edl_roms': '联想官方 9008 刷机包说明',

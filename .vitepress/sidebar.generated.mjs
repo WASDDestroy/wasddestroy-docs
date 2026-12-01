@@ -90,6 +90,16 @@ export default {
           "link": "/lenovo/unlock_application_page"
         },
         {
+          "text": "通用刷机教程",
+          "collapsed": false,
+          "items": [
+            {
+              "text": "保留用户数据和 Root 权限进行系统增量更新",
+              "link": "/lenovo/generic/update_while_keeping_root"
+            }
+          ]
+        },
+        {
           "text": "高通平台通用教程",
           "collapsed": false,
           "items": [
@@ -280,10 +290,6 @@ export default {
         {
           "text": "版本目录",
           "link": "/tb710fu-doc/generic/versions"
-        },
-        {
-          "text": "保留用户数据和 Root 权限进行系统增量更新",
-          "link": "/tb710fu-doc/generic/update_while_keeping_root"
         }
       ]
     },
