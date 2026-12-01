@@ -42,6 +42,10 @@ export default {
       "collapsed": false,
       "items": [
         {
+          "text": "序言",
+          "link": "/generic_knowledge/before_we_start"
+        },
+        {
           "text": "提问的智慧",
           "link": "/generic_knowledge/how_to_ask"
         },
@@ -279,10 +283,6 @@ export default {
       "text": "通用教程",
       "collapsed": false,
       "items": [
-        {
-          "text": "序言",
-          "link": "/tb710fu-doc/generic/before_we_start"
-        },
         {
           "text": "设备参数",
           "link": "/tb710fu-doc/generic/specs"

@@ -38,6 +38,7 @@ export default {
       label: '通识',
       collapsed: false,
       order: [
+        'before_we_start',
         'how_to_ask',
         'generic_flashing_warns',
         'root_guide',
@@ -86,7 +87,6 @@ export default {
           text: '通用教程',
           collapsed: false,
           items: [
-            'generic/before_we_start',
             'generic/specs',
             'generic/versions',
           ],
@@ -208,6 +208,7 @@ export default {
 
     'generic_knowledge/generic_flashing_warns': '刷机有风险',
     'generic_knowledge/root_guide': 'Root 教程导航',
+    'generic_knowledge/before_we_start': '序言',
 
     'lenovo/lenovo_quick_fix_tips': '官方刷机工具小妙招',
     'lenovo/research_on_sn_img': '解锁流程逆向',
@@ -220,7 +221,6 @@ export default {
     'lenovo/qualcomm/before_flashing': '全量备份 (必做) ⭐',
     'lenovo/qualcomm/root_your_device_lkm': '刷 Root (Ramdisk)',
 
-    'tb710fu-doc/generic/before_we_start': '序言',
     'tb710fu-doc/generic/specs': '设备参数',
     'tb710fu-doc/generic/versions': '版本目录',
     'tb710fu-doc/generic/faq': '常见问题速查',
