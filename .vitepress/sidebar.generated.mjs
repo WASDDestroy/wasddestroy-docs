@@ -278,14 +278,6 @@ export default {
         {
           "text": "保留用户数据和 Root 权限进行系统增量更新",
           "link": "/tb710fu-doc/generic/update_while_keeping_root"
-        },
-        {
-          "text": "刷入第三方 ROM (兰微卡鱼版)",
-          "link": "/tb710fu-doc/generic/flash_yu_s_third_party_rom"
-        },
-        {
-          "text": "刷入兰微卡鱼 ColorOS 专用修复模块",
-          "link": "/tb710fu-doc/generic/flash_fix_module_yu_c16"
         }
       ]
     },

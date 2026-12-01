@@ -93,8 +93,6 @@ export default {
             'generic/root_your_device_lkm',
             'generic/unbrick_device',
             'generic/update_while_keeping_root',
-            'generic/flash_yu_s_third_party_rom',
-            'generic/flash_fix_module_yu_c16',
           ],
         },
         {
@@ -215,8 +213,6 @@ export default {
     'tb710fu-doc/generic/before_flashing': '全量备份 (必做) ⭐',
     'tb710fu-doc/generic/root_your_device_lkm': '刷 Root (Ramdisk)',
     'tb710fu-doc/generic/update_while_keeping_root': '保留用户数据和 Root 权限进行系统增量更新',
-    'tb710fu-doc/generic/flash_yu_s_third_party_rom': '刷入第三方 ROM (兰微卡鱼版)',
-    'tb710fu-doc/generic/flash_fix_module_yu_c16': '刷入兰微卡鱼 ColorOS 专用修复模块',
     'tb710fu-doc/generic/faq': '常见问题速查',
     'tb710fu-doc/generic/resource_download': '资源下载',
     'tb710fu-doc/generic/notes_on_official_edl_roms': '联想官方 9008 刷机包说明',
