@@ -50,7 +50,7 @@ export default {
     },
 
     lenovo: {
-      label: '联想通用教程',
+      label: '联想通用',
       collapsed: false,
       order: [
         'lenovo_quick_fix_tips',
@@ -148,11 +148,11 @@ export default {
 
   dirs: {
     'lenovo/generic': {
-      label: '通用刷机教程',
+      label: '通用',
       order: ['update_while_keeping_root'],
     },
     'lenovo/qualcomm': {
-      label: '高通平台通用教程',
+      label: '高通',
       order: [
         'flash_unlocked_device',
         'lock_bootloader',

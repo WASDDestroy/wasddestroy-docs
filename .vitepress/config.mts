@@ -97,7 +97,6 @@ export default defineConfig({
         text: 'TB710FU Doc',
         items: [
           { text: '文档首页', link: '/tb710fu-doc/' },
-          { text: '通用教程', link: '/tb710fu-doc/generic/before_we_start' },
           { text: '更新日志', link: '/tb710fu-doc/generic/updatelog' },
           { text: '资源下载', link: '/tb710fu-doc/generic/resource_download' },
           { text: '问题反馈与技术交流', link: '/tb710fu-doc/generic/feedback' },
