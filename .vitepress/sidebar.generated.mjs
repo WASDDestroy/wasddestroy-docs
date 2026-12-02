@@ -272,6 +272,10 @@ export default {
             {
               "text": "图的遍历",
               "link": "/data-structure/graph/traverse_a_graph"
+            },
+            {
+              "text": "最小生成树算法",
+              "link": "/data-structure/graph/minimum_spanning_tree"
             }
           ]
         }
