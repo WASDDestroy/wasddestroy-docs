@@ -107,11 +107,11 @@ export default defineConfig({
     sidebar: rootSidebar,
 
     editLink: {
-      pattern: 'https://gitee.com/WASDDestroy/wasddestroy-docs/blob/master/:path'
+      pattern: 'https://github.com/WASDDestroy/wasddestroy-docs/blob/master/:path'
     },
 
     socialLinks: [
-      { icon: 'gitee', link: 'https://gitee.com/WASDDestroy/wasddestroy-docs' },
+      { icon: 'github', link: 'https://github.com/WASDDestroy/wasddestroy-docs' },
     ],
 
     footer: {
