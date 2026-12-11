@@ -276,6 +276,10 @@ export default {
             {
               "text": "最小生成树算法",
               "link": "/data-structure/graph/minimum_spanning_tree"
+            },
+            {
+              "text": "最短路径问题",
+              "link": "/data-structure/graph/shortest_path"
             }
           ]
         }

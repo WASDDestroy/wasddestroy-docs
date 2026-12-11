@@ -194,6 +194,8 @@ export default {
         'definition_and_features',
         'storage_structure',
         'traverse_a_graph',
+        'minimum_spanning_tree',
+        'shortest_path'
       ],
     }
   },
