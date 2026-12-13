@@ -4,3 +4,6 @@
 [submodule "data-structure"]
 	path = data-structure
 	url = https://gitee.com/WASDDestroy/data-structure.git
+[submodule "tb522fu-doc"]
+	path = tb522fu-doc
+	url = git@github.com:WASDDestroy/tb522fu-doc.git

@@ -144,6 +144,21 @@ export default {
         },
       ],
     },
+
+    'tb522fu-doc': {
+      label: 'TB522FU Doc',
+      exclude: ['README.md'],
+      tree: [
+        {
+          text: '通用教程',
+          collapsed: false,
+          items: [
+            'generic/specs',
+            'generic/versions',
+          ],
+        },
+      ],
+    },
   },
 
   dirs: {
@@ -245,5 +260,8 @@ export default {
     'tb710fu-doc/without_unlock/flash_3rd_party_rom': '刷入第三方 ROM 和自己创建的备份',
     'tb710fu-doc/without_unlock/update_while_keeping_root': '进行系统增量更新',
     'tb710fu-doc/without_unlock/unroot': '移除 Root',
+
+    'tb522fu-doc/generic/specs': '设备参数',
+    'tb522fu-doc/generic/versions': '版本目录',
   },
 }

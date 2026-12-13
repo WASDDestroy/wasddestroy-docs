@@ -425,5 +425,21 @@ export default {
         }
       ]
     }
+  ],
+  "/tb522fu-doc/": [
+    {
+      "text": "通用教程",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "设备参数",
+          "link": "/tb522fu-doc/generic/specs"
+        },
+        {
+          "text": "版本目录",
+          "link": "/tb522fu-doc/generic/versions"
+        }
+      ]
+    }
   ]
 }
