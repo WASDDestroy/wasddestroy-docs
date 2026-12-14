@@ -14,6 +14,10 @@ export default {
           "link": "/misc/qualcomm_unlock_exploit"
         },
         {
+          "text": "工程 ROM 清除回滚索引",
+          "link": "/misc/abl_rollback_index_clear"
+        },
+        {
           "text": "AVB 机制入门",
           "link": "/misc/avb_guide"
         },

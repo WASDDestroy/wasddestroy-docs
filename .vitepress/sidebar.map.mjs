@@ -26,6 +26,7 @@ export default {
       order: [
         'mi_unlock_bootloader',
         'qualcomm_unlock_exploit',
+        'abl_rollback_index_clear',
         'avb_guide',
         'avbtool_tutorial',
         'dd_command',
@@ -219,6 +220,7 @@ export default {
   titles: {
     'misc/mi_unlock_bootloader': '小米新设备解锁 Bootloader',
     'misc/qualcomm_unlock_exploit': '8750_Ennea.img 初步分析',
+    'misc/abl_rollback_index_clear': '工程 ROM 清除回滚索引',
     'misc/avb_guide': 'AVB 机制入门',
     'misc/avbtool_tutorial': 'avbtool.py 简易教程',
     'misc/dd_command': 'dd 命令',
