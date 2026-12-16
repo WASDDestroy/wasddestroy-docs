@@ -26,6 +26,7 @@ export default {
       order: [
         'mi_unlock_bootloader',
         'qualcomm_unlock_exploit',
+        'abl_rollback_index_clear',
         'avb_guide',
         'avbtool_tutorial',
         'dd_command',
@@ -144,6 +145,21 @@ export default {
         },
       ],
     },
+
+    'tb522fu-doc': {
+      label: 'TB522FU Doc',
+      exclude: ['README.md'],
+      tree: [
+        {
+          text: '通用教程',
+          collapsed: false,
+          items: [
+            'generic/specs',
+            'generic/versions',
+          ],
+        },
+      ],
+    },
   },
 
   dirs: {
@@ -204,6 +220,7 @@ export default {
   titles: {
     'misc/mi_unlock_bootloader': '小米新设备解锁 Bootloader',
     'misc/qualcomm_unlock_exploit': '8750_Ennea.img 初步分析',
+    'misc/abl_rollback_index_clear': '工程 ROM 清除回滚索引',
     'misc/avb_guide': 'AVB 机制入门',
     'misc/avbtool_tutorial': 'avbtool.py 简易教程',
     'misc/dd_command': 'dd 命令',
@@ -245,5 +262,8 @@ export default {
     'tb710fu-doc/without_unlock/flash_3rd_party_rom': '刷入第三方 ROM 和自己创建的备份',
     'tb710fu-doc/without_unlock/update_while_keeping_root': '进行系统增量更新',
     'tb710fu-doc/without_unlock/unroot': '移除 Root',
+
+    'tb522fu-doc/generic/specs': '设备参数',
+    'tb522fu-doc/generic/versions': '版本目录',
   },
 }

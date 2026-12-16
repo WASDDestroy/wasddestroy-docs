@@ -19,6 +19,10 @@ features:
     details: 小新 Pad Pro GT 刷机指南。
     link: /tb710fu-doc/index
     linkText: 跳转
+  - title: TB522FU Doc
+    details: 拯救者 Y900 13（2026）文档。
+    link: /tb522fu-doc/index
+    linkText: 跳转
   - title: 通识
     details: 刷机之前建议阅读这些文章
     link: /generic_knowledge

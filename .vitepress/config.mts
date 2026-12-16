@@ -102,6 +102,14 @@ export default defineConfig({
           { text: '问题反馈与技术交流', link: '/tb710fu-doc/generic/feedback' },
         ],
       },
+      {
+        text: 'TB522FU Doc',
+        items: [
+          { text: '文档首页', link: '/tb522fu-doc/' },
+          { text: '设备参数', link: '/tb522fu-doc/generic/specs' },
+          { text: '版本目录', link: '/tb522fu-doc/generic/versions' },
+        ],
+      },
     ],
 
     sidebar: rootSidebar,
