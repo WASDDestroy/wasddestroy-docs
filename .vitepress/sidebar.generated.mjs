@@ -284,6 +284,40 @@ export default {
             {
               "text": "最短路径问题",
               "link": "/data-structure/graph/shortest_path"
+            },
+            {
+              "text": "活动网络",
+              "link": "/data-structure/graph/activity_network"
+            },
+            {
+              "text": "关键路径",
+              "link": "/data-structure/graph/critical_path"
+            }
+          ]
+        },
+        {
+          "text": "查找算法",
+          "collapsed": false,
+          "items": [
+            {
+              "text": "查找的基本概念",
+              "link": "/data-structure/algo-lookup/definition_and_features"
+            },
+            {
+              "text": "顺序查找",
+              "link": "/data-structure/algo-lookup/sequential_lookup"
+            },
+            {
+              "text": "折半查找（二分查找）",
+              "link": "/data-structure/algo-lookup/binary_search"
+            },
+            {
+              "text": "分块查找",
+              "link": "/data-structure/algo-lookup/sparse_lookup"
+            },
+            {
+              "text": "二叉排序树",
+              "link": "/data-structure/algo-lookup/binary_search_tree"
             }
           ]
         }

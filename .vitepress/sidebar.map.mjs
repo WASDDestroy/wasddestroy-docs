@@ -74,7 +74,8 @@ export default {
         'stack_and_queue',
         'string_array_and_list',
         'tree',
-        'graph', 
+        'graph',
+        'algo-lookup',
       ],
     },
 
@@ -211,7 +212,19 @@ export default {
         'storage_structure',
         'traverse_a_graph',
         'minimum_spanning_tree',
-        'shortest_path'
+        'shortest_path',
+        'activity_network',
+        'critical_path'
+      ],
+    },
+    'data-structure/algo-lookup': {
+      label: '查找算法',
+      order: [
+        'definition_and_features',
+        'sequential_lookup',
+        'binary_search',
+        'sparse_lookup',
+        'binary_search_tree',
       ],
     }
   },
