@@ -107,7 +107,7 @@
   - `pnpm gen:sidebar:check`
   - `pnpm docs:build`
 - `lint:md` 使用 `.markdownlint-cli2.jsonc`：MD013 已关闭，允许 `<a>`、`<span>`。同一页避免重复标题（如不同章节都叫 `判空和判满` 会触发 MD024）。
-- 图片懒加载由 `.vitepress/config.mts` 开启；发布由 GitHub Actions `publish.yml` 手动触发，包含图片转换、构建、打包和 FTP 上传。提交到仓库不等于网站已更新。
+- 图片懒加载由 `.vitepress/config.mts` 开启；发布由 GitHub Actions `publish.yml` 手动触发，包含图片转换、构建、打包并产出 `dist.zip` Artifact 供手动上传。提交到仓库不等于网站已更新。
 - 文章默认不写 frontmatter；只有需要导出 Word 时保留 `output: word_document`。首页才使用 VitePress `layout: home`、`hero`、`features`。
 
 ## 提交约定
