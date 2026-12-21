@@ -225,6 +225,8 @@ export default {
         'binary_search',
         'sparse_lookup',
         'binary_search_tree',
+        'balanced_bin_tree',
+        'hash_list',
       ],
     }
   },

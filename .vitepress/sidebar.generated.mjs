@@ -318,6 +318,14 @@ export default {
             {
               "text": "二叉排序树",
               "link": "/data-structure/algo-lookup/binary_search_tree"
+            },
+            {
+              "text": "平衡二叉树",
+              "link": "/data-structure/algo-lookup/balanced_bin_tree"
+            },
+            {
+              "text": "散列表的查找",
+              "link": "/data-structure/algo-lookup/hash_list"
             }
           ]
         }
