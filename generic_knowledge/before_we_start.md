@@ -71,4 +71,4 @@ output: word_document
 
 ## 反馈与共建
 
-仅适合 TB710FU, 参见 [问题反馈与技术交流](../tb710fu-doc/generic/feedback.md)。
+参见 [问题反馈与技术交流](../tb710fu-doc/generic/feedback.md)。
