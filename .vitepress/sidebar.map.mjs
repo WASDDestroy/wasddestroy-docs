@@ -20,6 +20,19 @@
 
 export default {
   sections: {
+    projects: {
+      label: '最新力作',
+      collapsed: false,
+      order: [
+        'post_abl_fastboot',
+        'zux_ztool',
+        'tb710fu_recovery',
+        'xiaomi_sm8750_thales_twrp',
+        'avbtool_android_compose',
+        'skyward',
+      ],
+    },
+
     misc: {
       label: '杂项',
       collapsed: false,

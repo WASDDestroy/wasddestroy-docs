@@ -35,6 +35,10 @@ features:
     details: 数据结构（C 语言版），然而并不严格用 C 实现！
     link: /data-structure
     linkText: 跳转
+  - title: 最新力作
+    details: 并非最新
+    link: /projects/index
+    linkText: 跳转
   - title: 杂项
     details: 部分难以归类的内容
     link: /misc/index

@@ -1,5 +1,37 @@
 // 由 scripts/gen-sidebar.mjs 生成，请勿手工编辑。
 export default {
+  "/projects/": [
+    {
+      "text": "最新力作",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "Post-ABL Fastboot (PABL-FB)",
+          "link": "/projects/post_abl_fastboot"
+        },
+        {
+          "text": "ZTool (ZUX-ZTool)",
+          "link": "/projects/zux_ztool"
+        },
+        {
+          "text": "TB710FU TWRP 设备树",
+          "link": "/projects/tb710fu_recovery"
+        },
+        {
+          "text": "Xiaomi SM8750 TWRP 设备树",
+          "link": "/projects/xiaomi_sm8750_thales_twrp"
+        },
+        {
+          "text": "AVBDroid (AVBTool Android Compose)",
+          "link": "/projects/avbtool_android_compose"
+        },
+        {
+          "text": "Skyward Recovery（TB710FU 移植）",
+          "link": "/projects/skyward"
+        }
+      ]
+    }
+  ],
   "/misc/": [
     {
       "text": "杂项",
